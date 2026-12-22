@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed English Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#182333;--muted:#667085;--blue:#2864e8;--sky:#eaf1ff;--cream:#fffaf2;--green:#15956b;--line:#e7eaf0}
+    *{box-sizing:border-box} body{margin:0;background:var(--cream);color:var(--ink);font-family:Cairo,Arial,sans-serif}
+    .wrap{max-width:1120px;margin:auto;padding:24px}.nav{display:flex;justify-content:space-between;align-items:center;padding:8px 0 28px}.logo{font-weight:800;font-size:20px}.logo span{color:var(--blue)}
+    .pill{background:#fff;border:1px solid var(--line);padding:9px 16px;border-radius:999px;color:var(--muted);font-size:13px}
+    .hero{background:linear-gradient(120deg,#2864e8,#5c8cff);color:#fff;border-radius:28px;padding:42px;display:grid;grid-template-columns:1.3fr .7fr;gap:25px;overflow:hidden}.hero h1{font-size:42px;line-height:1.25;margin:0 0 12px}.hero p{font-size:17px;opacity:.9;max-width:600px}.hero-card{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:22px;align-self:center}.hero-card strong{font-size:35px;display:block}.button{display:inline-block;background:#fff;color:var(--blue);border:0;border-radius:12px;padding:12px 20px;font-family:inherit;font-weight:700;cursor:pointer;text-decoration:none;margin-top:12px}.section{margin-top:34px}.section-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.section h2{margin:0;font-size:24px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 8px 22px rgba(29,44,75,.04)}.card h3{margin:8px 0}.card p{color:var(--muted);font-size:14px;line-height:1.8}.tag{display:inline-block;background:var(--sky);color:var(--blue);border-radius:8px;padding:4px 9px;font-size:12px;font-weight:700}.today{display:grid;grid-template-columns:1fr 1fr;gap:16px}.task{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}.task:last-child{border:0}.task input{accent-color:var(--green);width:19px;height:19px;margin-top:5px}.task b{display:block}.task small{color:var(--muted)}.video{background:#101828;border-radius:16px;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;padding:20px}.video a{color:#fff;text-decoration:none}.play{font-size:42px;display:block}.progress{height:10px;background:#edf0f5;border-radius:99px;overflow:hidden}.progress i{display:block;width:20%;height:100%;background:var(--green);border-radius:99px}.footer{text-align:center;color:var(--muted);padding:38px 0 15px;font-size:13px}
+    @media(max-width:750px){.hero{grid-template-columns:1fr;padding:28px}.hero h1{font-size:31px}.grid,.today{grid-template-columns:1fr}.nav{padding-bottom:18px}}
+  </style>
+</head>
+<body>
+<main class="wrap">
+  <nav class="nav"><div class="logo">Ahmed <span>English Journey</span></div><div class="pill">رحلة يومية — 20 دقيقة</div></nav>
+  <section class="hero"><div><div class="tag" style="background:#dce7ff;color:#1851ce">أول أسبوع</div><h1>اتعلم إنجليزي بهدوء،<br>درس صغير كل يوم.</h1><p>مسار مرتب للمبتدئين: اسمع، كرر، اتكلم. من غير تشتت بين عشرات المصادر.</p><a class="button" href="#today">ابدأ درس اليوم ↓</a></div><div class="hero-card"><small>إنجازك هذا الأسبوع</small><strong id="days">0 / 7</strong><div class="progress"><i id="bar"></i></div><small>كل علامة = يوم مكتمل</small></div></section>
+  <section class="section" id="today"><div class="section-head"><h2>درس اليوم</h2><span class="tag">Level 1 · Beginner</span></div><div class="today"><div class="card"><span class="tag">Day 1</span><h3>التعريف بنفسك</h3><p>هنتمرن على جمل بسيطة تقدر تستخدمها من أول يوم.</p><div class="task"><input type="checkbox"><div><b>اسمع الدرس</b><small>افتح درس VOA الرسمي</small></div></div><div class="task"><input type="checkbox"><div><b>كرر الجمل بصوت عالٍ</b><small>3 مرات لكل جملة</small></div></div><div class="task"><input type="checkbox"><div><b>اعمل Shadowing معايا</b><small>ابعتلي: خلصت درس اليوم</small></div></div><a class="button" href="https://learningenglish.voanews.com/p/5644.html" target="_blank">فتح الدرس الرسمي</a></div><div class="video"><a href="https://www.youtube.com/@voalearningenglish" target="_blank"><span class="play">▶</span><b>افتح قناة VOA على YouTube</b><br><small>فيديوهات أمريكية مناسبة للمبتدئين</small></a></div></div></section>
+  <section class="section"><div class="section-head"><h2>مصادرك الأساسية</h2><span style="color:var(--muted);font-size:13px">3 مصادر فقط</span></div><div class="grid"><article class="card"><span class="tag">المصدر الرئيسي</span><h3>VOA Learning English</h3><p>دروس فيديو منظمة للمبتدئين، مع مفردات ونطق وكتابة.</p><a href="https://learningenglish.voanews.com/p/5644.html" target="_blank">ابدأ Level 1 ←</a></article><article class="card"><span class="tag">للاستماع</span><h3>BBC Learning English</h3><p>محادثات قصيرة ونطق طبيعي نستخدم منها مقطعًا للشادونج.</p><a href="https://www.bbclearningenglish.org/section/courses" target="_blank">شوف الدروس ←</a></article><article class="card"><span class="tag">عند الحاجة</span><h3>British Council</h3><p>قواعد وتمارين مرتبة، نرجع له فقط عندما نحتاج شرح قاعدة.</p><a href="https://learnenglish.britishcouncil.org/" target="_blank">افتح الموقع ←</a></article></div></section>
+  <div class="footer">كل يوم ابعتلي هنا: «درس اليوم» — وأنا أعمل معاك الشادونج والتصحيح.</div>
+</main>
+<script>
+ const checks=[...document.querySelectorAll('input[type="checkbox"]')];
+ const saved=JSON.parse(localStorage.getItem('englishChecks')||'[]'); checks.forEach((x,i)=>{x.checked=!!saved[i];x.onchange=()=>{localStorage.setItem('englishChecks',JSON.stringify(checks.map(c=>c.checked)));update()}});
+ function update(){const n=checks.filter(x=>x.checked).length;document.querySelector('#days').textContent=(n?1:0)+' / 7';document.querySelector('#bar').style.width=(n?20:0)+'%'} update();
+</script>
+</body></html>
